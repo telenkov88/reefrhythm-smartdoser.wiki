@@ -6,20 +6,17 @@
     5.Silicon thermal glue
 
 ## Parts:
-1)BIGTREETECH MKS Servo42C  Stepper Motor driver
-2)ESP32-S3 N16R8 Controller
-3)23mm(short) Nema 17 Stepper Motor for 3D printing head 
-4)Nema17 Peristaltic pump dosing head
-5)DC12-> 3.3v DC-DC Converter
-6)8pcs M2*3mm*3.2mm inserts for 3D printed threads
-7)40x40mm heatsink for Nema17 motor
-9)Thermal glue gun or epoxy glue to install esp32 in case
-10)Super glue
-11)Silicon thermag glue.
-12)DC cable with 5.5x2.5mm Female Jack
-13)12V 2A Power supply
-14)3D printed case from project
-15)8pcs M2 5mm screw
+* BIGTREETECH MKS Servo42C  Stepper Motor driver
+* ESP32-S3 N16R8 Controller
+* 23mm(short) Nema 17 Stepper Motor for 3D printing head 
+* Nema17 Peristaltic pump dosing head
+* DC12-> 3.3v DC-DC Converter
+* 8pcs M2*3mm*3.2mm inserts for 3D printed threads
+* 40x40mm heatsink for Nema17 motor
+* DC cable with 5.5x2.5mm Female Jack
+* 12V 2A Power supply
+* 3D printed case from project
+* 8pcs M2 5mm screw
 
 ![preaparation_all_together](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/bcc6335b-5fdd-4a76-bdaa-b66a76a47e3c)
 ![preparation_Servo42C_set](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/7825588b-e639-4531-ba58-2e85b23376d4)
