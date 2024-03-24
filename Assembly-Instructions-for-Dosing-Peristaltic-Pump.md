@@ -11,11 +11,11 @@
 * 23mm(short) Nema 17 Stepper Motor for 3D printing head 
 * Nema17 Peristaltic pump dosing head
 * DC12-> 3.3v DC-DC Converter
-* 8pcs M2*3mm*3.2mm inserts for 3D printed threads
+* 8pcs M2x3mmx3.2mm inserts for 3D printed threads
 * 40x40mm heatsink for Nema17 motor
 * DC cable with 5.5x2.5mm Female Jack
 * 12V 2A Power supply
-* 3D printed case from project
+* [3D printed case from project](https://github.com/telenkov88/reefrhythm-smartdoser/tree/master/hardware/case/1pump)
 * 8pcs M2 5mm screw
 
 ![preaparation_all_together](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/bcc6335b-5fdd-4a76-bdaa-b66a76a47e3c)
