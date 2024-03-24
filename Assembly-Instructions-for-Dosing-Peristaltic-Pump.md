@@ -44,6 +44,9 @@ This magnet will act as an angle sensor for the driver's encoder. Allow the glue
 Threaded Inserts Installation: Use a soldering iron to heat each M23mm3.2mm insert and press them into the designated spots in the 3D printed case for creating threaded holes. This will provide strong threads for screwing in components.
 Optional Holder: If your design includes a quick-release holder, case is compatible and prepared for its installation on the back, right, left, or bottom part.
 ![step2_inserts](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/fbaafb9d-0edc-47b0-a879-e445f36aa71a)
+![holder_1](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/035c3065-92f7-41ff-8b22-a73781fbafb5)
+![holder2](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/6971dc3f-a3d7-4ad4-86f1-0342f452e4e6)
+![holder3](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/e22196b8-0114-4740-8992-1a5ff5a73098)
 
 
 ### Step 3: Installing the Motor in the Case
