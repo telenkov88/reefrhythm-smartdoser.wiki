@@ -19,6 +19,8 @@ Ensure the shaft end is smooth and clean after cutting.
 Magnet Attachment: Locate the small magnet included in the BIGTREETECH MKS Servo42C stepper motor driver kit. 
 Apply a small amount of super glue to one side of the magnet and attach it to the backside of the motor's shaft. 
 This magnet will act as an angle sensor for the driver's encoder. Allow the glue to dry as per the manufacturer's instructions.
+
+
 ![step1_motor_sharft_12mm](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/57c94a53-9ce2-4009-befd-8e0ea9d1bd3e)
 ![step1_glue_magnet](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/6910ea36-daab-42e6-9df2-3069be069c12)
 
