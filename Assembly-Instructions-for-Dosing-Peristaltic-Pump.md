@@ -11,7 +11,7 @@
 * 23mm(short) Nema 17 Stepper Motor for 3D printing head with 12mm+ shaft
 * Nema17 Peristaltic pump dosing head
 * Small DC12-> 3.3v DC-DC Converter 1A
-* 8pcs M2x3mmx3.2mm inserts for 3D printed threads
+* 8pcs M2 3x3.2(OD)mm inserts for 3D printed threads
 * 40x40mm heatsink for Nema17 motor
 * DC cable with 5.5x2.5mm Female Jack
 * 12V 2A Power supply
