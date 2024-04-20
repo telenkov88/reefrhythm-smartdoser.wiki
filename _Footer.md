@@ -1,4 +1,5 @@
-# Assembly instraction:
-## https://github.com/telenkov88/reefrhythm-smartdoser/wiki/Assembly-Instructions-for-Dosing-Peristaltic-Pump
-
+# Assembly instruction:
+## [1-Head Doser](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/1%E2%80%90Head-Dosing-Peristaltic-Pump)
+## [3-head Doser with bottle stand](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/3%E2%80%90Head-doser-with-bottle-stand)
 ![fully_accembled_1](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/4ee85516-fed9-4d24-896f-353e887d2dab)
+
