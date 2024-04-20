@@ -59,6 +59,7 @@ Press gently to ensure good contact. Allow the glue to set as per its curing tim
 
 ### Step 7: Soldering wires
 Soldering Components: Following the electrical diagram provided with your components, solder the ESP32-S3 N16R8 controller, DC 3.3V converter, and the Servo42C driver together. Ensure each connection is solid and insulated to prevent short circuits.
+![wiring1](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/4cc7ef7e-ea26-43a6-96f8-ccbd50d5a53d)
 ![wires1](https://github.com/telenkov88/reefrhythm-smartdoser/blob/master/hardware/case/3pump_with_stand/assembly/7_solder_wires.jpg)
 ![wires2](https://github.com/telenkov88/reefrhythm-smartdoser/blob/master/hardware/case/3pump_with_stand/assembly/7_solder_wires2.jpg)
 ![wires_finish](https://github.com/telenkov88/reefrhythm-smartdoser/blob/master/hardware/case/3pump_with_stand/assembly/8_solder_wires_together.jpg)
