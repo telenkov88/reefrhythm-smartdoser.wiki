@@ -1,8 +1,9 @@
 ## Tools and Materials Needed:
-    1.Soldering iron
-    2.Thermal glue gun or epoxy glue
-    3.Super glue
-    4.Silicon thermal glue
+    1.Power tools for cutting stepper motor shaft
+    2.Soldering iron
+    3.Thermal glue gun or epoxy glue
+    4.Super glue
+    5.Silicon thermal glue
 
 
 ## Parts:
