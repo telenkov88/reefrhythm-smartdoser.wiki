@@ -8,7 +8,7 @@
 ## Parts:
 * BIGTREETECH MKS Servo42C  Stepper Motor driver
 * ESP32-S3 N16R8 Controller
-* 23mm(short) Nema 17 Stepper Motor for 3D printing head with 12mm shaft
+* 23mm(short) Nema 17 Stepper Motor for 3D printing head with 18mm shaft
 * Nema17 Peristaltic pump dosing head
 * Small DC12-> 3.3v DC-DC Converter 1A
 * 8pcs M2 3x3.2(OD)mm inserts for 3D printed threads
@@ -28,7 +28,7 @@ Before starting the assembly, ensure you have all the listed components and tool
 Work in a clean, well-lit area and follow safety precautions for handling electronics and power tools.
 
 ### Step 1: Preparing the Stepper Motor
-Shaft Adjustment: If the Nema 17 stepper motor's shaft is longer than 12mm, carefully cut it down to size using appropriate power tools. 
+Shaft Adjustment: If the Nema 17 stepper motor's shaft is longer than 18mm, carefully cut it down to size using appropriate power tools. 
 Ensure the shaft end is smooth and clean after cutting.
 Magnet Attachment: Locate the small magnet included in the BIGTREETECH MKS Servo42C stepper motor driver kit. 
 Apply a small amount of super glue to one side of the magnet and attach it to the backside of the motor's shaft. 
