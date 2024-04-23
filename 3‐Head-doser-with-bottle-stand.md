@@ -30,6 +30,8 @@ Shaft Adjustment: If the Nema 17 stepper motor's shaft is longer than 18mm, care
 Ensure the shaft end is smooth and clean after cutting.
 _17HD-3003-22B is ready to go without adjusting shaft length_
 
+![Stepper doser shaft](https://private-user-images.githubusercontent.com/26632086/316308746-57c94a53-9ce2-4009-befd-8e0ea9d1bd3e.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTM4NDY1MTksIm5iZiI6MTcxMzg0NjIxOSwicGF0aCI6Ii8yNjYzMjA4Ni8zMTYzMDg3NDYtNTdjOTRhNTMtOWNlMi00MDA5LWJlZmQtOGUwZWE5ZDFiZDNlLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA0MjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNDIzVDA0MjMzOVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTA3YWIwMGI1YmQyOGVhMDVmMGIzMzcyZjg5YjVmNTc3NjczY2RjMGU2ZjM3MjU3ZjE2MmQ4MjQ5NDZhYmQ0ZTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.kAxgh0_p18kbTlKXReQl9NSYo3b_J0OvLDxz3zK0ikg)
+
 ### Step 2: Assembly stepper motor with case:
 Positioning: Place the motor inside the case. Use the long screw from the Servo42C set to secure the motor. 
 ![motor installing](https://github.com/telenkov88/reefrhythm-smartdoser/blob/master/hardware/case/3pump_with_stand/assembly/2_assembly_motor.jpg)
