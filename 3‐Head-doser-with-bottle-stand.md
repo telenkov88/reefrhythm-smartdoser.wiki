@@ -41,7 +41,8 @@ Positioning: Place the motor inside the case. Use the long screw from the Servo4
 Magnet Attachment: Locate the small magnet included in the BIGTREETECH MKS Servo42C stepper motor driver kit. 
 Apply a small amount of super glue to one side of the magnet and attach it to the backside of the motor's shaft. 
 This magnet will act as an angle sensor for the driver's encoder. Allow the glue to dry as per the manufacturer's instructions.
-![https://github.com/telenkov88/reefrhythm-smartdoser/blob/master/hardware/case/3pump_with_stand/assembly/3_glue_magnets.jpg](magnets)
+![3_glue_magnets](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/47234c12-c216-4f7d-aecf-85919622a166)
+
 
 ### Step 4: Install_inserts
 Threaded Inserts Installation: Use a soldering iron to heat each M2 insert and press them into the designated spots in the 3D printed case for creating threaded holes. This will provide strong threads for screwing in components.
