@@ -8,7 +8,7 @@
 ## Parts:
 * BIGTREETECH MKS Servo42C  Stepper Motor driver
 * ESP32-S3 N16R8 Controller
-* 23mm(short) Nema 17 Stepper Motor for 3D printing head with 18mm shaft
+* 23mm(short) Nema 17 Stepper Motor for 3D printing head with 18mm shaft. 17HD-3003-22B or similar
 * Nema17 Peristaltic pump dosing head
 * Small DC12-> 3.3v DC-DC Converter 1A
 * 8pcs M2 3x3.2(OD)mm inserts for 3D printed threads
