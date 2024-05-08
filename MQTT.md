@@ -20,30 +20,30 @@ Where X - ID of pump from 1 to 9
 
 {"dose": 75.0, "id": 1, "remain": 3850.0, "storage": 4000, "name": "Pump 1"}
 
-* id - pump id
-* Dose - last dose
-* remain - amount of reagent in storage left
-* storage - volume of storage
-* name: given name of pump
+* id: pump id
+* Dose: last dose
+* remain: amount of reagent in storage left
+* Storage: volume of storage
+* Name: given name of pump
 
-Command for pump controlling:
-1) Dose amount ml in duration seconds:
+Command for pump control:
+1) Dose amount in mL in duration seconds:
 /ReefRhythm/dcda0c10c060/dose
-data in json:
+data in JSON:
 {"id":1, "amount":2, "duration":60, "direction":1}
 * Where id- id of pump 1-9
-* amount - amount ml to dose
-* duration - dosing duration in sec
-* direction - 1 for Clockwise, 0 for Counter-clockwise
+* amount: amount of mL to dose
+* duration: dosing duration in seconds
+* Direction: 1 for clockwise, 0 for counter-clockwise
 
-1)Rotate Motor with RPM in duration seconds:
+1) Rotate motor with RPM in duration seconds:
 /ReefRhythm/dcda0c10c060/run
-data in json:
+data in JSON:
 {"id":1, "rpm":2, "duration":60, "direction":1}
 * Where id- id of pump 1-9
-* rpm- revolution per minute
-* duration - dosing duration in sec
-* direction - 1 for Clockwise, 0 for Counter-clockwise
+* rpm: revolution per minute
+* duration: dosing duration in seconds
+* Direction: 1 for clockwise, 0 for counter-clockwise
 
 
 
