@@ -16,6 +16,7 @@ Connected/Disconnected
 Where 7600 - current free memory in KB
 ## 3. Dosing statistic:
 /ReefRhythm/dcda0c10c060/pump{X}
+
 Where X - ID of pump from 1 to 9
 
 {"dose": 75.0, "id": 1, "remain": 3850.0, "storage": 4000, "name": "Pump 1"}
