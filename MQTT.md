@@ -5,8 +5,7 @@ Each ReefRhythm Smart Doser has its unique ID than can be found on Settings-> MQ
 For this pump unique ID:
 /ReefRhythm/**dcda0c10c060**/
 
-
-On MQTT broker pump will publish 
+# On MQTT broker pump will publish 
 1. Status:
 /ReefRhythm/dcda0c10c060/status
 Connected/Disconnected
@@ -26,7 +25,11 @@ Where X - ID of pump from 1 to 9
 * Storage: volume of storage
 * Name: given name of pump
 
-Command for pump control:
+![image](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/5770175d-9328-425d-bef8-8dcf432befa5)
+
+
+
+# Command for pump control:
 1) Dose amount in mL in duration seconds:
 /ReefRhythm/dcda0c10c060/dose
 data in JSON:
