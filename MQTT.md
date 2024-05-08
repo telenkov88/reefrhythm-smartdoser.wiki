@@ -12,6 +12,7 @@ Connected/Disconnected
 ## 2. Free memory:
 /ReefRhythm/dcda0c10c060/free_mem
 {"free_mem": 7600}
+
 Where 7600 - current free memory in KB
 ## 3. Dosing statistic:
 /ReefRhythm/dcda0c10c060/pump{X}
