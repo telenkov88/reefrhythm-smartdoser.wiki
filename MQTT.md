@@ -6,14 +6,14 @@ For this pump unique ID:
 /ReefRhythm/**dcda0c10c060**/
 
 # On MQTT broker pump will publish 
-1. Status:
+## 1. Status:
 /ReefRhythm/dcda0c10c060/status
 Connected/Disconnected
-2. Free memory:
+## 2. Free memory:
 /ReefRhythm/dcda0c10c060/free_mem
 {"free_mem": 7600}
 Where 7600 - current free memory in KB
-3. Dosing statistic:
+## 3. Dosing statistic:
 /ReefRhythm/dcda0c10c060/pump{X}
 Where X - ID of pump from 1 to 9
 
@@ -30,8 +30,10 @@ Where X - ID of pump from 1 to 9
 
 
 # Command for pump control:
-1) Dose amount in mL in duration seconds:
+## 1) Dose amount in mL in duration seconds:
+
 /ReefRhythm/dcda0c10c060/dose
+
 data in JSON:
 {"id":1, "amount":2, "duration":60, "direction":1}
 * Where id- id of pump 1-9
@@ -39,8 +41,10 @@ data in JSON:
 * duration: dosing duration in seconds
 * Direction: 1 for clockwise, 0 for counter-clockwise
 
-1) Rotate motor with RPM in duration seconds:
+## 1) Rotate motor with RPM in duration seconds:
+
 /ReefRhythm/dcda0c10c060/run
+
 data in JSON:
 {"id":1, "rpm":2, "duration":60, "direction":1}
 * Where id- id of pump 1-9
