@@ -1,4 +1,5 @@
 # Assembly instruction:
+## [MKS Servo42C Driver Setup](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/MKS-Servo42C-Driver-Setup)
 ## [1-Head Doser](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/1%E2%80%90Head-Dosing-Peristaltic-Pump)
 ## [3-head Doser with bottle stand](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/3%E2%80%90Head-doser-with-bottle-stand)
 ### [MQTT](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/MQTT)
