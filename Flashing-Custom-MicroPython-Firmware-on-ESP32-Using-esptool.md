@@ -62,6 +62,9 @@ Execute the following command in the terminal to flash the firmware:
 
 On the settings page, you can assign a hostname to your ESP32. This allows you to access it using <Hostname>.local in your local network. Examples of hostnames could be reefrhythm-controller or aquarium-doser.
 
+### 11. Apply Settings
+On the settings page press **Apply **button. ESP32 will automatically restart and connect to your local wifi network.
+
 # Final Steps
 
     After completing these steps, your ESP32 should be connected to your local network and accessible via the <hostname>.local you set.
