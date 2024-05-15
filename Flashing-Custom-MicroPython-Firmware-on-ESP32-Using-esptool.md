@@ -26,17 +26,23 @@ Open a terminal or command prompt and install esptool using pip:
 
 Download the latest firmware files from the GitHub repository:
 
-    Visit [ReefRhythm Smart Doser Releases](https://github.com/telenkov88/reefrhythm-smartdoser/releases/tag/latest)
-    Download the following files: bootloader.bin, micropython.bin, and partition-table.bin.
+Visit [ReefRhythm Smart Doser Releases](https://github.com/telenkov88/reefrhythm-smartdoser/releases/tag/latest)
+Download the following files: bootloader.bin, micropython.bin, and partition-table.bin.
 
 ### 4. Prepare the Firmware Files
 
-    Navigate in the terminal to the directory where you downloaded the firmware files.
+Navigate in the terminal to the directory where you downloaded the firmware files.
+
+Windows:
+`cd C:\Users\%USERNAME%\Downloads`
+
+Linux/MacOS:
+`cd ~/Downloads`
 
 ### 5. Connect the ESP32 in Boot Mode
 
-    Connect your ESP32 to the PC using a USB cable.
-    Ensure the ESP32 is in Boot mode. This may involve holding down the Boot button on your ESP32 while connecting it.
+Connect your ESP32 to the PC using a USB cable.
+Ensure the ESP32 is in Boot mode. This may involve holding down the Boot button on your ESP32 while connecting it.
 
 ### 6. Flash the Firmware
 
@@ -46,17 +52,17 @@ Execute the following command in the terminal to flash the firmware:
 
 ### 7. Restart the ESP32
 
-    After flashing, manually restart the ESP32 by pressing the Reset button or by power cycling the device.
+After flashing, manually restart the ESP32 by pressing the Reset button or by power cycling the device.
 
 ### 8. Initial Boot
 
-    Allow 1-2 minutes for the ESP32 to boot up for the first time.
-    Connect to the WiFi AP of the ESP32, which appears as ReefRhythm-<random_number>.
+Allow 1-2 minutes for the ESP32 to boot up for the first time.
+Connect to the WiFi AP of the ESP32, which appears as ReefRhythm-<random_number>.
 
 ### 9. Configure WiFi Settings
 
-    Open a web browser and navigate to 192.168.4.1 to access the microcontroller’s server.
-    Set up the WiFi network by entering the SSID and password for your local network.
+Open a web browser and navigate to 192.168.4.1 to access the microcontroller’s server.
+Set up the WiFi network by entering the SSID and password for your local network.
 
 ### 10. Set Hostname
 
@@ -67,8 +73,8 @@ On the settings page press **Apply** button. ESP32 will automatically restart an
 
 # Final Steps
 
-    After completing these steps, your ESP32 should be connected to your local network and accessible via the <hostname>.local you set.
-    Check connectivity and functionality to ensure the firmware is operating as expected.
+After completing these steps, your ESP32 should be connected to your local network and accessible via the <hostname>.local you set.
+Check connectivity and functionality to ensure the firmware is operating as expected.
 
 # Troubleshooting
 
