@@ -34,9 +34,11 @@ Download the following files: bootloader.bin, micropython.bin, and partition-tab
 Navigate in the terminal to the directory where you downloaded the firmware files.
 
 Windows:
+
 `cd C:\Users\%USERNAME%\Downloads`
 
 Linux/MacOS:
+
 `cd ~/Downloads`
 
 ### 5. Connect the ESP32 in Boot Mode
