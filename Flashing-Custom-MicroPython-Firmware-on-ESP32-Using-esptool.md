@@ -2,6 +2,9 @@
 
 This guide will help you install custom MicroPython firmware on an ESP32 microcontroller. Follow each step carefully to ensure successful firmware installation and setup.
 
+# Video
+https://www.youtube.com/watch?v=FIvo3xRmVGg
+
 ### Requirements
 * A computer with Python 3 installed.
 * ESP32 microcontroller.
