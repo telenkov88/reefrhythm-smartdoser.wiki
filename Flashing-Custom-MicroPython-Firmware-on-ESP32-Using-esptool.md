@@ -20,7 +20,7 @@ Ensure Python 3 is installed on your computer. You can download it from [python.
 
 Open a terminal or command prompt and install esptool using pip:
 
-`pip install esptool`
+    `pip install esptool`
 
 ### 3. Download the Latest Firmware
 
