@@ -20,7 +20,7 @@ Ensure Python 3 is installed on your computer. You can download it from [python.
 
 Open a terminal or command prompt and install esptool using pip:
 
-    `pip install esptool`
+    pip install esptool
 
 ### 3. Download the Latest Firmware
 
@@ -35,11 +35,11 @@ Navigate in the terminal to the directory where you downloaded the firmware file
 
 Windows:
 
-`cd C:\Users\%USERNAME%\Downloads`
+    cd C:\Users\%USERNAME%\Downloads
 
 Linux/MacOS:
 
-`cd ~/Downloads`
+    cd ~/Downloads
 
 ### 5. Connect the ESP32 in Boot Mode
 
@@ -50,7 +50,7 @@ Ensure the ESP32 is in Boot mode. This may involve holding down the Boot button 
 
 Execute the following command in the terminal to flash the firmware:
 
-`python -m esptool -b 460800 --before default_reset --after hard_reset --chip esp32s3 write_flash --erase-all --flash_mode dio --flash_size 16MB --flash_freq 80m 0x0 bootloader.bin 0x8000 partition-table.bin 0x10000 micropython.bin`
+    python -m esptool -b 460800 --before default_reset --after hard_reset --chip esp32s3 write_flash --erase-all --flash_mode dio --flash_size 16MB --flash_freq 80m 0x0 bootloader.bin 0x8000 partition-table.bin 0x10000 micropython.bin
 
 ### 7. Restart the ESP32
 
