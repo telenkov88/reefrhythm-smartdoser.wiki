@@ -21,14 +21,14 @@ To ensure your drivers operate accurately:
 Configure the communication mode:
 
     After calibration, return to the main menu.
-    Navigate to and select ‘Mode Settings’.
+    Navigate to and select ‘Mode’.
     Choose ‘CR_UART’ to enable UART communication mode.
 
 ### 3. Set UART Baud Rate
 
 Adjust the communication speed:
 
-    Return to the main menu and select ‘UART Settings’.
+    Return to the main menu and select ‘UartBaud’.
     Set the baud rate to ‘38400’.
     Confirm and save your settings.
 
@@ -36,7 +36,7 @@ Adjust the communication speed:
 
 Ensure each pump has a unique address from 0xE0 to 0xE8:
 
-    Access ‘Address Configuration’ from the main menu.
+    Access ‘UartAddr’ from the main menu.
     Assign ‘0xE0’ to the first pump, increasing sequentially up to ‘0xE8’ for the ninth pump.
     Confirm and save each address setting.
 
