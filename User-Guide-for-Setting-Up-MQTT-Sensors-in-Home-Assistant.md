@@ -12,7 +12,8 @@ Prerequisites
 * Add the following MQTT sensor configurations:
 
 
-`mqtt:
+```
+mqtt:
   sensor:
     - name: "Limewater"
       state_topic: "/ReefRhythm/dcda0c190c18/pump1"
@@ -29,4 +30,4 @@ Prerequisites
       icon: "mdi:memory-arrow-down"
       json_attributes_topic: "/ReefRhythm/dcda0c190c18/free_mem"
       unique_id: "doser_{{ value_json.name | replace(' ', '_') | regex_replace('[^a-z0-9_]', '', ignorecase=True) | lower }}_free_mem"
-`
+```
