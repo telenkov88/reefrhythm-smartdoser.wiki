@@ -39,6 +39,14 @@ Prerequisites:
 * Select Button.
 * Name it Start Dosing Pump.
 
+## Button for Stop Dosing
+
+* Navigate to Settings > Devices & Services > Helpers.
+* Click + Create Helper.
+* Select Button.
+* Name it Stop Dosing Pump.
+
+
 # Step 2: Add Automation
 
 Add the following automation to your automations.yaml file. 
