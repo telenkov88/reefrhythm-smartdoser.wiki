@@ -1,4 +1,4 @@
-This guide will help you set up control of a dosing pump in Home Assistant for devices that use MQTT topics in the format /ReefRhythm/<unique_id>/pumpX, where X can range from 1 to 9 for devices with multiple pumps. 
+This guide will help you set up control of a dosing pump in Home Assistant for devices that use MQTT topics in the format /ReefRhythm/<unique_id>/dose. 
 You will create necessary UI elements and automation for the process.
 
 Prerequisites:
@@ -64,7 +64,7 @@ This automation listens for the button press and sends the MQTT message with the
           }
   mode: single
 ```
-**Replace <unique_id> with the actual device ID and pumpX with the appropriate pump number.**
+**Replace <unique_id> and id with with the appropriate pump number.**
 
 # Step 3: Add UI Elements to Dashboard
 1. Navigate to your Home Assistant Dashboard.
@@ -77,3 +77,7 @@ This automation listens for the button press and sends the MQTT message with the
 * input_button.start_dosing_pump (Button for Start Dosing)
 
 5. Click Save.
+
+
+![Screenshot 2024-05-16 202317](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/500a39ed-ecf6-438d-b55d-e2378bc7a1de)
+![Screenshot 2024-05-16 202332](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/ccfda517-f134-4ac5-b819-29781b68b3c2)
