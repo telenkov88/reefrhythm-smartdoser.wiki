@@ -43,7 +43,7 @@ data in JSON:
 * duration: dosing duration in seconds
 * Direction: 1 for clockwise, 0 for counter-clockwise
 
-## 1) Rotate motor with RPM in duration seconds:
+## 2) Rotate motor with RPM in duration seconds:
 
 /ReefRhythm/dcda0c10c060/run
 
@@ -54,5 +54,9 @@ data in JSON:
 * duration: dosing duration in seconds
 * Direction: 1 for clockwise, 0 for counter-clockwise
 
+## 3) Stop Pump:
+/ReefRhythm/dcda0c10c060/stop
 
-
+data in JSON:
+{"id":1}
+* Where id- id of pump 1-9
