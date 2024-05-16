@@ -44,11 +44,11 @@ mqtt:
 ```
 - platform: template
   sensors:
-    <sensor name>_pumpX_dose:
+    <sensor_name>_pumpX_dose:
       friendly_name: "<sensor_name> PumpX Dose"
       unit_of_measurement: 'ml'
       value_template: "{{ state_attr('sensor.<sensor name>_pumpX', 'dose') }}"
-    <sensor name>_pumpX_storage:
+    <sensor_name>_pumpX_storage:
       friendly_name: "<sensor_name> PumpX Storage"
       unit_of_measurement: 'ml'
       value_template: "{{ state_attr('sensor.<sensor name>_pumpX', 'storage') }}"
