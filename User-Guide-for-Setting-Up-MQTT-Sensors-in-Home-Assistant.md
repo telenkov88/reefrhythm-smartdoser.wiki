@@ -76,3 +76,64 @@ mqtt:
 
 This setup allows you to maintain a structured approach to configuring multiple devices and pumps in Home Assistant, making your system scalable and easy to manage.
 
+
+
+# Configuration example
+
+1-Head doser with unique ID /ReefRhythm/dcda0c190c18/ are dosin Limewater to aquarium.
+![Screenshot 2024-05-16 134415](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/919a296c-de10-458b-aa88-6d066caed142)
+
+configuration.yaml:
+```
+sensor: !include sensors.yaml
+
+mqtt:
+  sensor:
+    - name: "Limewater"
+      state_topic: "/ReefRhythm/dcda0c190c18/pump1"
+      value_template: "{{ value_json.remain }}"
+      unit_of_measurement: 'ml'
+      icon: "mdi:cup"
+      json_attributes_topic: "/ReefRhythm/dcda0c190c18/pump1"
+      unique_id: "doser_{{ value_json.name | replace(' ', '_') | regex_replace('[^a-z0-9_]', '', ignorecase=True) | lower }}"
+
+    - name: "Limewater Free Memory"
+      state_topic: "/ReefRhythm/dcda0c190c18/free_mem"
+      value_template: "{{ value_json.free_mem }}"
+      unit_of_measurement: 'kB'
+      icon: "mdi:memory-arrow-down"
+      json_attributes_topic: "/ReefRhythm/dcda0c190c18/free_mem"
+      unique_id: "doser_{{ value_json.name | replace(' ', '_') | regex_replace('[^a-z0-9_]', '', ignorecase=True) | lower }}_free_mem"
+
+```
+
+sensors.yaml:
+```
+- platform: template
+  sensors:
+    limewater_dose:
+      friendly_name: "Limewater Dose"
+      unit_of_measurement: 'ml'
+      icon_template: "{{ 'mdi:water-pump' }}"
+      value_template: "{{ state_attr('sensor.limewater', 'dose') }}"
+      unique_id: "doser_{{ value_json.name | replace(' ', '_') | regex_replace('[^a-z0-9_]', '', ignorecase=True) | lower }}_dose"
+    limewater_storage:
+      friendly_name: "Limewater Storage"
+      unit_of_measurement: 'ml'
+      icon_template: "{{ 'mdi:cup' }}"
+      value_template: "{{ state_attr('sensor.limewater', 'storage') }}"
+      unique_id: "doser_{{ value_json.name | replace(' ', '_') | regex_replace('[^a-z0-9_]', '', ignorecase=True) | lower }}_storage"
+```
+
+
+Overview in Home Assistant:
+![Screenshot 2024-05-16 134747](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/9d9f827e-a21b-41a6-b94f-5b169dcd6997)
+![Screenshot 2024-05-16 134828](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/4d8ffce6-1865-4839-a480-6a2fcd50e26f)
+![Screenshot 2024-05-16 134820](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/126abcbb-5688-48cd-84a7-9fcab0f0f340)
+![Screenshot 2024-05-16 134811](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/a6296607-b24f-48ed-b77a-527ebcdad186)
+
+
+
+
+
+
