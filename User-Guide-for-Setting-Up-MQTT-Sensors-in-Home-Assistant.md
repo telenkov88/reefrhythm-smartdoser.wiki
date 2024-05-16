@@ -15,7 +15,7 @@ Prerequisites
 ```
 mqtt:
   sensor:
-    - name: "<sensor name>"
+    - name: "<sensor_name>"
       state_topic: "/ReefRhythm/<unique id>/pumpX"
       value_template: "{{ value_json.remain }}"
       unit_of_measurement: 'ml'
@@ -23,7 +23,7 @@ mqtt:
       json_attributes_topic: "/ReefRhythm/<unique id>/pumpX"
       unique_id: "doser_{{ value_json.name | replace(' ', '_') | regex_replace('[^a-z0-9_]', '', ignorecase=True) | lower }}"
 
-    - name: "<sensor name> Free Memory"
+    - name: "<sensor_name> Free Memory"
       state_topic: "/ReefRhythm/<unique id>/free_mem"
       value_template: "{{ value_json.free_mem }}"
       unit_of_measurement: 'kB'
@@ -32,7 +32,7 @@ mqtt:
       unique_id: "doser_{{ value_json.name | replace(' ', '_') | regex_replace('[^a-z0-9_]', '', ignorecase=True) | lower }}_free_mem"
 ```
 
-* Replace <sensor name> with the actual device name.
+* Replace <sensor_name> with the actual device name.
 * Replace <unique_id> with the actual device ID and pumpX with the appropriate pump number.
 
 
@@ -45,17 +45,17 @@ mqtt:
 - platform: template
   sensors:
     <sensor name>_pumpX_dose:
-      friendly_name: "<sensor name> PumpX Dose"
+      friendly_name: "<sensor_name> PumpX Dose"
       unit_of_measurement: 'ml'
       value_template: "{{ state_attr('sensor.<sensor name>_pumpX', 'dose') }}"
     <sensor name>_pumpX_storage:
-      friendly_name: "<sensor name> PumpX Storage"
+      friendly_name: "<sensor_name> PumpX Storage"
       unit_of_measurement: 'ml'
       value_template: "{{ state_attr('sensor.<sensor name>_pumpX', 'storage') }}"
 
 ```
 
-* Replace <sensor name> with the actual device name.
+* Replace sensor_name with the actual device name.
 * Replace pumpX with each pump number as needed.
 
 
