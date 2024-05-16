@@ -63,6 +63,21 @@ This automation listens for the button press and sends the MQTT message with the
             "duration": {{ states('input_number.dosing_pump_duration') | float }}
           }
   mode: single
+
+- alias: "Stop Dosing Pump"
+  trigger:
+    - platform: event
+      event_type: state_changed
+      event_data:
+        entity_id: input_button.stop_dosing_pump
+  action:
+    - service: mqtt.publish
+      data_template:
+        topic: "/ReefRhythm/<unique_id>/stop"
+        payload:  >
+          {"id": 1} # Hardcoded ID of the pump
+  mode: single
+
 ```
 **Replace <unique_id> and id with with the appropriate pump number.**
 
