@@ -126,7 +126,8 @@ sensors.yaml:
 ```
 
 
-Overview in Home Assistant:
+## Overview in Home Assistant:
+
 ![Screenshot 2024-05-16 134747](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/9d9f827e-a21b-41a6-b94f-5b169dcd6997)
 ![Screenshot 2024-05-16 134828](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/4d8ffce6-1865-4839-a480-6a2fcd50e26f)
 ![Screenshot 2024-05-16 134820](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/126abcbb-5688-48cd-84a7-9fcab0f0f340)
