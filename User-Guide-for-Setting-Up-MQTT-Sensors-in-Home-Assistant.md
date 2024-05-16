@@ -1,6 +1,6 @@
 # Overview
 
-This guide explains how to set up MQTT sensors in Home Assistant for devices that use MQTT topics in the format /ReefRhythm/<unique id>/pumpX, where X can range from 1 to 9 for devices with multiple pumps.
+This guide explains how to set up MQTT sensors in Home Assistant for devices that use MQTT topics in the format /ReefRhythm/<unique_id>/pumpX, where X can range from 1 to 9 for devices with multiple pumps.
 Prerequisites
 
 * Home Assistant with MQTT integration configured.
