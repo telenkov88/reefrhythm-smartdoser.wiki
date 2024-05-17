@@ -124,9 +124,10 @@ This automation listens for the button press and sends the MQTT message with the
 
 # Step 3: Add UI Elements to Dashboard
 1. Navigate to your Home Assistant Dashboard.
-2. Click on Add Card.
-3. Select Entities.
-4. Add the following entities to the card:
+3. Click on Edit Dashboard.
+4. Click on Add Card.
+5. Select Entities.
+6. Add the following entities to the card:
 * input_boolean.dosing_pump_direction (Toggle for Direction)
 * input_number.dosing_pump_amount (Number for Amount)
 * input_number.dosing_pump_duration (Number for Duration)
