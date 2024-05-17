@@ -12,14 +12,14 @@ Prerequisites:
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Toggle.
-* Name it ```Dosing Pump Direction```
+* Name it `Dosing Pump Direction`
 
 ### Number for Amount
 
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Number.
-* Name it Dosing Pump Amount.
+* Name it `Dosing Pump Amount`
 * Set the unit of measurement to mL.
 * Specify a range (e.g., minimum 0, maximum 1000).
 
@@ -28,7 +28,7 @@ Prerequisites:
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Number.
-* Name it Dosing Pump Duration.
+* Name it `Dosing Pump Duration`
 * Set the unit of measurement to seconds.
 * Specify a range (e.g., minimum 1, maximum 3600).
 
@@ -37,21 +37,21 @@ Prerequisites:
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Button.
-* Name it Refill Dosing Pump.
+* Name it `Refill Dosing Pump`
 
 ## Button for Start Dosing
 
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Button.
-* Name it Start Dosing Pump.
+* Name it `Start Dosing Pump`
 
 ## Button for Stop Dosing
 
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Button.
-* Name it Stop Dosing Pump.
+* Name it `Stop Dosing Pump`
 
 
 # Step 2: Add Automation
