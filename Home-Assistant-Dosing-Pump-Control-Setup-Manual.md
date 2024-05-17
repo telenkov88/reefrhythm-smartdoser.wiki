@@ -79,7 +79,7 @@ This automation listens for the button press and sends the MQTT message with the
   action:
     - service: mqtt.publish
       data_template:
-        topic: "/ReefRhythm/<unique_id>/pumpX/dose"
+        topic: "/ReefRhythm/<unique_id>/dose"
         payload: >
           {
             "id": 1,
@@ -120,7 +120,7 @@ This automation listens for the button press and sends the MQTT message with the
 
 
 ```
-### **Replace `<unique_id>`, `id` and `pumpX `with with the appropriate pump number.**
+### **Replace `<unique_id>` with pump MQTT id, `id`  with with the appropriate pump number.**
 
 
 ## Step 3: Validate and Restart Home Assistant
