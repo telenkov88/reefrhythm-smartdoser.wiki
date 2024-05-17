@@ -60,3 +60,12 @@ data in JSON:
 data in JSON:
 {"id":1}
 * Where id- id of pump 1-9
+
+
+
+## 3) Refill Pump Storage:
+/ReefRhythm/dcda0c10c060/refill
+
+data in JSON:
+{"id":1}
+* Where id- id of pump 1-9
