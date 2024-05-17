@@ -12,7 +12,7 @@ Prerequisites:
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Toggle.
-* Name it Dosing Pump Direction.
+* Name it `Dosing Pump Direction`
 
 ### Number for Amount
 
