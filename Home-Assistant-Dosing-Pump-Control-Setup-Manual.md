@@ -131,7 +131,8 @@ This automation listens for the button press and sends the MQTT message with the
 * input_number.dosing_pump_amount (Number for Amount)
 * input_number.dosing_pump_duration (Number for Duration)
 * input_button.start_dosing_pump (Button for Start Dosing)
-
+* input_button.stop_dosing_pump (Button for Start Dosing)
+* input_button.refill_dosing_pump (Button for Refill Dosing container)
 5. Click Save.
 
 
