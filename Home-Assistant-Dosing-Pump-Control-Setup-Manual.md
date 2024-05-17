@@ -82,7 +82,7 @@ This automation listens for the button press and sends the MQTT message with the
         topic: "/ReefRhythm/<unique_id>/pumpX/dose"
         payload: >
           {
-            "id": 1,  # Hardcoded ID of the pump
+            "id": 1,
             "direction": {% if is_state('input_boolean.dosing_pump_direction', 'on') %}1{% else %}0{% endif %}, 
             "amount": {{ states('input_number.dosing_pump_amount') | float }}, 
             "duration": {{ states('input_number.dosing_pump_duration') | float }}
@@ -100,7 +100,7 @@ This automation listens for the button press and sends the MQTT message with the
       data_template:
         topic: "/ReefRhythm/<unique_id>/stop"
         payload:  >
-          {"id": 1} # Hardcoded ID of the pump
+          {"id": 1}
   mode: single
 
 
@@ -113,14 +113,14 @@ This automation listens for the button press and sends the MQTT message with the
   action:
     - service: mqtt.publish
       data_template:
-        topic: "/ReefRhythm/`<unique_id>`/refill"
+        topic: "/ReefRhythm/<unique_id>/refill"
         payload:  >
-          {"id": 1} # Hardcoded ID of the pump
+          {"id": 1}
   mode: single
 
 
 ```
-### **Replace <unique_id> and id with with the appropriate pump number.**
+### **Replace `<unique_id>`, `id` and `pumpX `with with the appropriate pump number.**
 
 
 ## Step 3: Validate and Restart Home Assistant
