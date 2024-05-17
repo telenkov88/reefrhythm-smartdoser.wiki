@@ -62,7 +62,7 @@ Prerequisites:
 * Click + Create Helper.
 * Select Button.
 * Name it `Stop Dosing Pump`
-
+* Select icon `mdi:close-octagon`
 
 # Step 2: Add Automation
 
