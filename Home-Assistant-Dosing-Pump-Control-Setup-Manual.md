@@ -120,21 +120,35 @@ This automation listens for the button press and sends the MQTT message with the
 
 
 ```
-**Replace <unique_id> and id with with the appropriate pump number.**
+### **Replace <unique_id> and id with with the appropriate pump number.**
 
-# Step 3: Add UI Elements to Dashboard
+
+## Step 3: Validate and Restart Home Assistant
+
+* Validate your configuration in Home Assistant via `Developer tools` > `Yaml` > `Check Configuration`.
+* Restart Home Assistant to apply the changes via `Developer tools` > `Yaml` > `Restart` > `Restart Home Assistant`.
+
+
+
+
+# Step 4: Add UI Elements to Dashboard
 1. Navigate to your Home Assistant Dashboard.
 3. Click on Edit Dashboard.
 4. Click on Add Card.
 5. Select Entities.
 6. Add the following entities to the card:
-* input_boolean.dosing_pump_direction (Toggle for Direction)
-* input_number.dosing_pump_amount (Number for Amount)
-* input_number.dosing_pump_duration (Number for Duration)
-* input_button.start_dosing_pump (Button for Start Dosing)
-* input_button.stop_dosing_pump (Button for Start Dosing)
-* input_button.refill_dosing_pump (Button for Refill Dosing container)
+* `input_boolean.dosing_pump_direction` (Toggle for Direction)
+* `input_number.dosing_pump_amount` (Number for Amount)
+* `input_number.dosing_pump_duration` (Number for Duration)
+* `input_button.start_dosing_pump` (Button for Start Dosing)
+* `input_button.stop_dosing_pump` (Button for Start Dosing)
+* `input_button.refill_dosing_pump` (Button for Refill Dosing container)
 5. Click Save.
+
+
+
+
+
 
 
 ![Screenshot 2024-05-16 202317](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/500a39ed-ecf6-438d-b55d-e2378bc7a1de)
