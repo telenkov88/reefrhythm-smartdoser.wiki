@@ -61,8 +61,8 @@ mqtt:
 
 ## Step 3: Validate and Restart Home Assistant
 
-* Validate your configuration in Home Assistant via Configuration > Server Controls > Check Configuration.
-* Restart Home Assistant to apply the changes.
+* Validate your configuration in Home Assistant via `Developer tools` > `Yaml` > `Check Configuration`.
+* Restart Home Assistant to apply the changes via `Developer tools` > `Yaml` > `Restart` > `Restart Home Assistant`.
 
 ## Step 4: Accessing Sensor Data
 
