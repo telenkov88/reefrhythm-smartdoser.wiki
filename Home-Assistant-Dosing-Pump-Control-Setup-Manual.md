@@ -113,7 +113,7 @@ This automation listens for the button press and sends the MQTT message with the
   action:
     - service: mqtt.publish
       data_template:
-        topic: "/ReefRhythm/<unique_id>/refill"
+        topic: "/ReefRhythm/`<unique_id>`/refill"
         payload:  >
           {"id": 1} # Hardcoded ID of the pump
   mode: single
