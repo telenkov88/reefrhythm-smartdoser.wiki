@@ -32,6 +32,13 @@ Prerequisites:
 * Set the unit of measurement to seconds.
 * Specify a range (e.g., minimum 1, maximum 3600).
 
+## Button for Refilling Container
+
+* Navigate to Settings > Devices & Services > Helpers.
+* Click + Create Helper.
+* Select Button.
+* Name it Refill Dosing Pump.
+
 ## Button for Start Dosing
 
 * Navigate to Settings > Devices & Services > Helpers.
@@ -85,6 +92,22 @@ This automation listens for the button press and sends the MQTT message with the
         payload:  >
           {"id": 1} # Hardcoded ID of the pump
   mode: single
+
+
+- alias: "Refill Dosing Pump"
+  trigger:
+    - platform: event
+      event_type: state_changed
+      event_data:
+        entity_id: input_button.refill_dosing_pump
+  action:
+    - service: mqtt.publish
+      data_template:
+        topic: "/ReefRhythm/<unique_id>/refill"
+        payload:  >
+          {"id": 1} # Hardcoded ID of the pump
+  mode: single
+
 
 ```
 **Replace <unique_id> and id with with the appropriate pump number.**
