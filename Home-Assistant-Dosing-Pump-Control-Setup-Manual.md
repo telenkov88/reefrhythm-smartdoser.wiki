@@ -7,21 +7,27 @@ Prerequisites:
 
 
 ## Step 1: Create Helpers
+
+
 ### Toggle for Direction
 
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Toggle.
 * Name it `Dosing Pump Direction`
+* Select icon `mdi:cog-clockwise`
 
 ### Number for Amount
 
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Number.
-* Name it `Dosing Pump Amount`
-* Set the unit of measurement to mL.
+* Name it `Dosing Pump Remains`
+* Select icon `mdi:cup-water`
+* Select display mode `input field`
 * Specify a range (e.g., minimum 0, maximum 1000).
+* Set the unit of measurement to mL.
+
 
 ### Number for Duration
 
@@ -29,8 +35,10 @@ Prerequisites:
 * Click + Create Helper.
 * Select Number.
 * Name it `Dosing Pump Duration`
-* Set the unit of measurement to seconds.
+* Select icon `mdi:timer-10`
 * Specify a range (e.g., minimum 1, maximum 3600).
+* Select display mode `Slider`
+* Set the unit of measurement to `seconds`.
 
 ## Button for Refilling Container
 
@@ -38,6 +46,7 @@ Prerequisites:
 * Click + Create Helper.
 * Select Button.
 * Name it `Refill Dosing Pump`
+* Select icon `mdi:battery-plus-variant`
 
 ## Button for Start Dosing
 
@@ -45,6 +54,7 @@ Prerequisites:
 * Click + Create Helper.
 * Select Button.
 * Name it `Start Dosing Pump`
+* Select icon `mdi:water-pump`
 
 ## Button for Stop Dosing
 
