@@ -37,7 +37,7 @@ Prerequisites:
 * Name it `Dosing Pump Duration`
 * Select icon `mdi:timer-10`
 * Specify a range (e.g., minimum 1, maximum 3600).
-* Select display mode `Slider`
+* Select display mode `input field`
 * Set the unit of measurement to `seconds`.
 
 ## Button for Refilling Container
