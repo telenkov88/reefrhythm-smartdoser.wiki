@@ -1,4 +1,4 @@
-This guide will help you configure WhatsApp and Telegram notifications for your peristaltic pump project using CallMeBot.
+This guide will help you configure WhatsApp and Telegram notifications for your peristaltic pump project using [CallMeBot](https://www.callmebot.com/).
 WhatsApp Notifications Setup
 
 # Navigate to Settings:
