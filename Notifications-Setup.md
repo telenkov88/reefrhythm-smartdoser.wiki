@@ -33,7 +33,7 @@ Receive notifications for each dosing operation.
 * Notifications are sent every 10 minutes because of service limitations 25 messages in 240min
 
 ## Aggregation Process
-The system aggregates all notifications generated within the last 5 minutes and sends them in a single message to either WhatsApp or Telegram.
+The system aggregates all notifications generated within the last 10 minutes and sends them in a single message to either WhatsApp or Telegram.
 
 ### Rationale
 * Efficiency: Aggregating notifications helps to reduce the number of messages sent, which is especially important given CallMeBot's free service limitations on message frequency.
