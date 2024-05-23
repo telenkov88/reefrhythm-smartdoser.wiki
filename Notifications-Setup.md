@@ -14,23 +14,23 @@ WhatsApp Notifications Setup
 
 # Notification Preferences
 
-You can choose which notifications you want to receive:
-    Empty Container Notification:
-        Receive notifications when the dosing pump empties a reagent container.
+## You can choose which notifications you want to receive:
+### Empty Container Notification:
+Receive notifications when the dosing pump empties a reagent container.
 
-    Dosing Notification:
-        Receive notifications for each dosing operation.
+### Dosing Notification:
+Receive notifications for each dosing operation.
 
 # Notification Frequency and Aggregation
-    Notifications are sent every 5 minutes.
+* Notifications are sent every 5 minutes.
 
 ## Aggregation Process
-    The system aggregates all notifications generated within the last 5 minutes and sends them in a single message to either WhatsApp or Telegram.
+The system aggregates all notifications generated within the last 5 minutes and sends them in a single message to either WhatsApp or Telegram.
 
 ### Rationale
-    Efficiency: Aggregating notifications helps to reduce the number of messages sent, which is especially important given CallMeBot's free service limitations on message frequency.
-    Clarity: By bundling multiple notifications into one, users receive a clear and concise summary of all recent activities instead of numerous individual messages.
-    Resource Management: This approach minimizes the risk of hitting service limits, ensuring that critical notifications are still delivered reliably.
+* Efficiency: Aggregating notifications helps to reduce the number of messages sent, which is especially important given CallMeBot's free service limitations on message frequency.
+* Clarity: By bundling multiple notifications into one, users receive a clear and concise summary of all recent activities instead of numerous individual messages.
+* Resource Management: This approach minimizes the risk of hitting service limits, ensuring that critical notifications are still delivered reliably.
 
 ### Example Configuration
 Here is an example of how your configuration might look:
