@@ -21,6 +21,9 @@ Receive notifications when the dosing pump empties a reagent container.
 ### Dosing Notification:
 Receive notifications for each dosing operation.
 
+![Screenshot 2024-05-23 184300](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/d421b992-fe71-4831-b2aa-9a26d42874db)
+
+
 # Notification Frequency and Aggregation
 * Notifications are sent every 5 minutes.
 
