@@ -43,3 +43,6 @@ Here is an example of how your configuration might look:
 
 # Final Notes
 Make sure you have valid API keys and that your WhatsApp number and Telegram nickname are correctly entered to receive notifications without issues. Enjoy seamless monitoring of your aquarium's reagent dosing with automated notifications!
+
+
+![Screenshot 2024-05-23 184025](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/e46950a8-356a-48bc-91ea-664558f1d834)
