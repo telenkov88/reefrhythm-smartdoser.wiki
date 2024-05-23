@@ -6,5 +6,7 @@
 ## [MQTT](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/MQTT)
 ## [User Guide for Setting Up MQTT Sensors in Home Assistant](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/User-Guide-for-Setting-Up-MQTT-Sensors-in-Home-Assistant)
 ## [Home Assistant Dosing Pump Control Setup Manual](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/Home-Assistant-Dosing-Pump-Control-Setup-Manual)
+## [Notifications Setup](https://github.com/telenkov88/reefrhythm-smartdoser/wiki/Notifications-Setup)
+
 ![fully_accembled_1](https://github.com/telenkov88/reefrhythm-smartdoser/assets/26632086/4ee85516-fed9-4d24-896f-353e887d2dab)
 
