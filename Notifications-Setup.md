@@ -30,6 +30,9 @@ Receive notifications for each dosing operation.
 
 # Notification Frequency and Aggregation
 * Notifications are sent every 10 minutes because of service limitations 25 messages in 240min
+* WhatsApp will receive last 10 updates because of message size limitations
+* Telegram will receive last 50 updates because of message size limitations
+
 
 ## Aggregation Process
 The system aggregates all notifications generated within the last 10 minutes and sends them in a single message to either WhatsApp or Telegram.
