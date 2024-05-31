@@ -22,7 +22,7 @@ Prerequisites:
 * Navigate to Settings > Devices & Services > Helpers.
 * Click + Create Helper.
 * Select Number.
-* Name it `Dosing Pump Remains`
+* Name it `Dosing Pump Amount`
 * Select icon `mdi:cup-water`
 * Select display mode `input field`
 * Specify a range (e.g., minimum 0, maximum 1000).
