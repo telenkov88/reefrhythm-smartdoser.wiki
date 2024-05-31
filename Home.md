@@ -1,1 +1,1 @@
-Welcome to the reefrhythm-smartdoser wiki!
+# [Wiki is moved to dedicated Repository](https://github.com/telenkov88/ReefRhythm-Wiki/wiki)
